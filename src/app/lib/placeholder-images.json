@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "todolist-hero",
+      "description": "To Do List modern workspace with tasks",
+      "imageUrl": "https://picsum.photos/seed/todolist1/1200/600",
+      "imageHint": "modern workspace productivity"
+    }
+  ]
+}
